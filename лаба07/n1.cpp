@@ -10,7 +10,7 @@ int main() {
     const int TARGET_COL = 2; // Третий столбец (индекс 2)
     int matrix[ROWS][COLS];
 
-    // Простой генератор псевдослучайных чисел (без сторонних библиотек)
+    // Простой генератор псевдослучайных чисел
     unsigned int seed = 12345;
     for (int i = 0; i < ROWS; i++) {
         for (int j = 0; j < COLS; j++) {
